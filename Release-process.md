@@ -11,6 +11,6 @@
 1. Get the PR approved and merged.
 1. For a new minor version, create a new branch (for a patch release, switch to branch) `release/x.x` based on `main` (for a patch release, merge/cherry-pick) and push it upstream.
 1. `git tag -a x.x.x -m "Release version x.x.x"`
-1. `git push x.x.x`
+1. `git push upstream refs/tags/x.x.x`
 1. Wait for CI job to complete
 1. Make sure the `pkl-lang.org` CI built these changes and they are showing in the website.
