@@ -9,7 +9,7 @@
 1. Create the changelog for the new version on `changelog.adoc`.
 1. Create a "Prepare release x.x.x" commit with the above changes and open a PR to `main`.
 1. Get the PR approved and merged.
-1. Create a new branch `release/x.x` based on `main` and push it upstream.
+1. For a new minor version, create a new branch (for a patch release, switch to branch) `release/x.x` based on `main` (for a patch release, merge/cherry-pick) and push it upstream.
 1. `git tag -a x.x.x -m "Release version x.x.x"`
 1. `git push x.x.x`
 1. Wait for CI job to complete
